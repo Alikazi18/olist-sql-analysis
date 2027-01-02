@@ -1,14 +1,16 @@
-# Olist E-commerce SQL Analysis
+# Olist E-commerce Analysis
 
-End-to-end analysis of the Olist Brazilian e-commerce dataset (9 tables) in MySQL.
+Analysis of the Olist Brazilian e-commerce dataset (9 tables): cleaned and queried in MySQL, then visualised in a 4-page Power BI dashboard.
 
-## What I did
+## Tools
+MySQL, Power BI, DAX
+
+## SQL analysis
 - Loaded 9 CSV files using `LOAD DATA LOCAL INFILE`
 - Cleaned the data column by column
 - Added primary and foreign keys and built an ER diagram
 - Answered business questions with SQL
 
-## Questions and findings
 | # | Question | Finding |
 |---|---|---|
 | 1 | How does revenue change by month? | Revenue peaked in Nov 2017 (R$987,765), followed by May 2018 (R$977,545) |
@@ -18,9 +20,28 @@ End-to-end analysis of the Olist Brazilian e-commerce dataset (9 tables) in MySQ
 | 5 | Does late delivery affect review scores? | Late orders average 2.27 stars vs 4.29 for on-time |
 | 6 | Which categories perform best and worst? | Health & Beauty is highest (R$1.23M), Security & Services lowest (R$283) |
 
+![ER diagram](sql/er_diagram.png)
+
+## Power BI dashboard
+- **Delivery:** 91.9% of orders arrive on time. Late orders spend far longer with the carrier (25.7 vs 7.8 days).
+- **Reviews:** Late orders average a 2.6 review score, on-time orders 4.2.
+- **Late peaks:** Late rates were highest in Feb–Mar 2018, with another rise in Nov 2017.
+- **Sales:** Health & Beauty, Watches & Gifts, and Bed, Bath & Table bring in about 26% of product revenue.
+- **Payments:** Credit cards account for about 78% of payment value.
+- **Location:** AL (24%) and MA (20%) have the highest late rates. São Paulo city has the most orders.
+
+Download the `.pbix` file from the `powerbi` folder and open it in Power BI Desktop.
+
+### Screenshots
+![Products](powerbi/products.png)
+![Orders](powerbi/orders.png)
+![Delivery](powerbi/delivery.png)
+![Location](powerbi/location.png)
+
 ## Files
-- `Olist_ecomm_proj.sql` - loading, cleaning, keys and analysis
-- `er_diagram.png` - table relationships
+- `sql/Olist_ecomm_proj.sql` - loading, cleaning, keys and analysis
+- `sql/er_diagram.png` - table relationships
+- `powerbi/` - dashboard screenshots
 
 ## Dataset
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
