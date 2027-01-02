@@ -31,7 +31,8 @@ MySQL, Power BI, DAX
 - **Payments:** Credit cards account for about 78% of payment value.
 - **Location:** AL (24%) and MA (20%) have the highest late rates. São Paulo city has the most orders.
 
-Download the `.pbix` file from this repository and open it in Power BI Desktop.
+### Power BI (.pbxi) file
+[Download the Power BI file from Google Drive](https://drive.google.com/file/d/1t0Vkq3t3e28vj4aGF_41sx4sCen8IgJV/view?usp=drive_link) and open it in Power BI Desktop.
 
 ## Screenshots
 
@@ -51,9 +52,6 @@ Download the `.pbix` file from this repository and open it in Power BI Desktop.
 - `Olist_ecomm_proj.sql` - loading, cleaning, keys and analysis
 - `er_diagram.png` - table relationships
 - `*.png` - dashboard screenshots
-
-### Power BI 
-[Download the Power BI file from Google Drive](https://drive.google.com/file/d/1t0Vkq3t3e28vj4aGF_41sx4sCen8IgJV/view?usp=drive_link) and open it in Power BI Desktop.
 
 ## Dataset
 [Brazilian E-Commerce Public Dataset by Olist](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce)
